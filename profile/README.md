@@ -4,6 +4,8 @@
 > What if the cheapest handheld on the shelf ran Android, despite redditors claiming the [juice wasn't worth the squeeze](https://www.reddit.com/r/SBCGaming/s/bsPASTSKY2)?
 
 andr36oid is a custom Android CFW for the R36S and the whole family of RK3326 clones. It is based on Android 11 (I call it 11.5 - see below) on a 5.10-272 kernel, with the UI reworked for a 640x480 console and its game controls. Many optimizations and modifications have gone into the kernel, UI and systems. Your standard arrangement of emulators that work on this chip come preinstalled, and some of them have received special attention to accelerate them specifically in an Android environment on Cortex A35 CPU cores and our Mali GPU.
+
+Don't let old posts discourage you from trying this OS. While the start was bumpy for us, andr36oid has grown into a mature OS that I would say is worthy of consideration. I daily drive it for everything, it has been great for me. A lot of the things people usually don't like about Android-based firmware is removed, the system is snappy and boots quite fast. However, if you are a puritan or want the fastest start up possible, and never need to use Android apps or games, the other firmwares for this console and chipset are great. I personally can recommend [dArkOSen](https://github.com/djparentx/dArkOSen-R36S) by our friend @djparentx, whose efforts part of this OS, especially the kernel base, are built on.
   
 We aim to support **any RK3326-based device that can boot an SD card** and at least 1GB of RAM. If yours is not yet supported, open a GitHub issue with boot files that work with any other OS. I will add support for it.
   
