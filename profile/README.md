@@ -3,9 +3,9 @@
 *Philosophy: Trying to answer the question*
 > What if the cheapest handheld on the shelf ran Android, despite redditors claiming the [juice wasn't worth the squeeze](https://www.reddit.com/r/SBCGaming/s/bsPASTSKY2)?
 
-andr36oid is a custom Android CFW for the R36S and the whole family of RK3326 clones. It is based on Android 11 (I call it 11.5 - see below) on a 5.10-272 kernel, with the UI reworked for a 640x480 console and its game controls. Many optimizations and modifications have gone into the kernel, UI and systems. Your standard arrangement of emulators that work on this chip come preinstalled, and some of them have received special attention to accelerate them specifically in an Android environment on Cortex A35 CPU cores and our Mali GPU.
+andr36oid is a custom Android CFW for the R36S and the whole family of RK3326 clones. It is based on Android 11 (I call it 11.5 - see below) on a 5.10.272 kernel updated to the newest 2026 patches from (CIP)[https://cip-project.org/], with the UI reworked for a 640x480 console and its game controls. Many optimizations and modifications have gone into the kernel, UI and systems. Your standard arrangement of emulators that work on this chip come preinstalled, and some of them have received special attention to accelerate them specifically in an Android environment on Cortex A35 CPU cores and our Mali GPU.
 
-Don't let old posts discourage you from trying this OS. While the start was bumpy for us, andr36oid has grown into a mature OS that I would say is worthy of consideration. I daily drive it for everything, it has been great for me. A lot of the things people usually don't like about Android-based firmware is removed, the system is snappy and boots quite fast. However, if you are a puritan or want the fastest start up possible, and never need to use Android apps or games, the other firmwares for this console and chipset are great. I personally can recommend [dArkOSen](https://github.com/djparentx/dArkOSen-R36S) by our friend @djparentx, whose efforts part of this OS, especially the kernel base, are built on.
+Don't let old posts discourage you from trying this OS. While the start was bumpy for us, andr36oid has grown into a mature OS that I would say is worthy of consideration. I daily drive it for everything, it has been great for me. A lot of the things people usually don't like about Android-based firmware is removed, the system is snappy and boots quite fast. However, if you are a puritan or want the fastest start up possible, and never need to use Android apps or games, the other firmwares for this console and chipset are great. I personally can recommend [dArkOSen](https://github.com/djparentx/dArkOSen-R36S) by our friend @djparentx, whose efforts part of this OS, especially the kernel base, are built on. dArkOSen and similar other CFWs can run alongside ("multiboot") andr36oid.
   
 We aim to support **any RK3326-based device that can boot an SD card** and at least 1GB of RAM. If yours is not yet supported, open a GitHub issue with boot files that work with any other OS. I will add support for it.
   
@@ -18,7 +18,7 @@ Install should be simple. Download the flasher, put your SD card into a USB micr
 ## Android
 For all intents and purposes, this is Android 11.  
 However, for the Rockchip 5.10 BSP kernel to actually work, some parts from Android 12 have been backported to Android 11.  
-I personally call this Android 11.5, because so much is based on technology for newer versions, but I decided to stay on 11 deliberately because it still supports nearly everything this SoC could run, but it is also much lighter on RAM than later versions.
+I personally call this Android 11.5, because much is based on technology for newer versions, but I decided to stay on 11 deliberately because it still supports nearly everything this SoC could run, but it is also much lighter on RAM than later versions.
 
 ## What works
 - The R36S and it's siblings, and a large and growing list of clones from one image, with per-board panel, DTB and charging profiles
@@ -33,7 +33,7 @@ I personally call this Android 11.5, because so much is based on technology for 
 - Hotfixes applied from the card at boot, with no reflash
 - in a future release: **The Subsystem for Linux** (see below)
 
-## andr36oid Subsystem for Linux ( NOT YET OUT - DEC 15 2026 RELEASE )
+## andr36oid Subsystem for Linux
 andr36oid is not simply a standalone operating system. It is a container platform as well. You can install many of your favourite custom firmwares alongside it:
   
 - ArkOS
